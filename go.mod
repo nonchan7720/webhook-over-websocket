@@ -3,7 +3,7 @@ module github.com/nonchan7720/webhook-over-websocket
 go 1.27.4
 
 require (
-	github.com/alicebob/miniredis/v2 v2.40.0
+	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/cli/browser v1.3.0
 	github.com/cli/safeexec v1.0.1
 	github.com/denisbrodbeck/machineid v1.0.1
