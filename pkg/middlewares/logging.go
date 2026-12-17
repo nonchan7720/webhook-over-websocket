@@ -1,7 +1,6 @@
 package middlewares
 
 import (
-	"fmt"
 	"log/slog"
 	"net/http"
 	"time"
@@ -28,7 +27,9 @@ func Logging(skipper Skipper) func(http.Handler) http.Handler {
 				slog.String("request-path", url),
 			}
 			log := slog.With(requestWith...)
-			log.Info(fmt.Sprintf("request calling: %s", url))
+			// パスはリクエスト由来の値なので、メッセージには埋め込まず request-path 属性だけに出す
+			// （構造化ログのハンドラーがエスケープするので、ログインジェクションを防げる）。
+			log.Info("request calling")
 			h.ServeHTTP(w, r)
 			end := time.Now()
 			latency := end.Sub(start)
@@ -36,7 +37,7 @@ func Logging(skipper Skipper) func(http.Handler) http.Handler {
 				slog.Time("response-time", end),
 				slog.String("latency", secToTime(latency)),
 			)
-			log.Info(fmt.Sprintf("response calling: %s", url))
+			log.Info("response calling")
 		})
 	}
 }
