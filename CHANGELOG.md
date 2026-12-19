@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.4](https://github.com/nonchan7720/webhook-over-websocket/compare/v1.10.3...v1.10.4) (2026-12-19)
+
+
+### Miscellaneous
+
+* **deps:** update golang version to v1.27.5 ([#157](https://github.com/nonchan7720/webhook-over-websocket/issues/157)) ([18180e6](https://github.com/nonchan7720/webhook-over-websocket/commit/18180e6737778de61e06f2a6c857b3f7272384bc))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#153](https://github.com/nonchan7720/webhook-over-websocket/issues/153)) ([4e4fa5c](https://github.com/nonchan7720/webhook-over-websocket/commit/4e4fa5cc8b0caeb792d97c5f4cf0859aa1c8a994))
+
 ## [1.10.3](https://github.com/nonchan7720/webhook-over-websocket/compare/v1.10.2...v1.10.3) (2026-12-16)
 
 
