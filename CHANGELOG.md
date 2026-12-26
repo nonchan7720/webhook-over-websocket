@@ -1,5 +1,28 @@
 # Changelog
 
+## [1.10.4](https://github.com/nonchan7720/webhook-over-websocket/compare/v1.10.3...v1.10.4) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/klauspost/compress to v1.21.0 ([#159](https://github.com/nonchan7720/webhook-over-websocket/issues/159)) ([3402764](https://github.com/nonchan7720/webhook-over-websocket/commit/34027643f8581edb863a31a35b062e6d65a6b5dd))
+* リクエストパスをログメッセージに埋め込まず、gosec G706 を解消する ([#166](https://github.com/nonchan7720/webhook-over-websocket/issues/166)) ([6b3561d](https://github.com/nonchan7720/webhook-over-websocket/commit/6b3561df176f9da4ec7b051824ab00debdff0ced))
+
+
+### Miscellaneous
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([#168](https://github.com/nonchan7720/webhook-over-websocket/issues/168)) ([c825894](https://github.com/nonchan7720/webhook-over-websocket/commit/c8258946cda24d296dbc43559ba96359943c0452))
+* **deps:** update actions/upload-pages-artifact action to v5.0.1 ([#164](https://github.com/nonchan7720/webhook-over-websocket/issues/164)) ([8214183](https://github.com/nonchan7720/webhook-over-websocket/commit/82141834282f39d44f7ea0826b781a573fd17b70))
+* **deps:** update golang docker tag to v1.27.5 ([#165](https://github.com/nonchan7720/webhook-over-websocket/issues/165)) ([e596fe5](https://github.com/nonchan7720/webhook-over-websocket/commit/e596fe54820f2919734f014161d7aa6ce9b92e5b))
+* **deps:** update golang version to v1.27.5 ([#157](https://github.com/nonchan7720/webhook-over-websocket/issues/157)) ([18180e6](https://github.com/nonchan7720/webhook-over-websocket/commit/18180e6737778de61e06f2a6c857b3f7272384bc))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#153](https://github.com/nonchan7720/webhook-over-websocket/issues/153)) ([4e4fa5c](https://github.com/nonchan7720/webhook-over-websocket/commit/4e4fa5cc8b0caeb792d97c5f4cf0859aa1c8a994))
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#160](https://github.com/nonchan7720/webhook-over-websocket/issues/160)) ([5e4438f](https://github.com/nonchan7720/webhook-over-websocket/commit/5e4438fbdb44640d8961cf13f2876b7288dc68c9))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#167](https://github.com/nonchan7720/webhook-over-websocket/issues/167)) ([547198d](https://github.com/nonchan7720/webhook-over-websocket/commit/547198d57df24fbd4ba4694a10fa89a39cd5b2e7))
+* **deps:** update jdx/mise-action action to v5.6.1 ([#158](https://github.com/nonchan7720/webhook-over-websocket/issues/158)) ([63f62ab](https://github.com/nonchan7720/webhook-over-websocket/commit/63f62ab79ccd26375304177433f06de8f2bef692))
+* **deps:** update jdx/mise-action action to v5.6.2 ([#161](https://github.com/nonchan7720/webhook-over-websocket/issues/161)) ([3ac7102](https://github.com/nonchan7720/webhook-over-websocket/commit/3ac71021999719c869c09f997d38f63f317880e5))
+* **deps:** update node.js to v26.15.1 ([#163](https://github.com/nonchan7720/webhook-over-websocket/issues/163)) ([0db57d5](https://github.com/nonchan7720/webhook-over-websocket/commit/0db57d5dd08821e15b55e1f48e8bd463c0d658b2))
+* **deps:** update traefik docker tag to v3.8.2 ([#162](https://github.com/nonchan7720/webhook-over-websocket/issues/162)) ([b282dc3](https://github.com/nonchan7720/webhook-over-websocket/commit/b282dc3e03c5d86822aac65ee3b5154b17132ad2))
+
 ## [1.10.3](https://github.com/nonchan7720/webhook-over-websocket/compare/v1.10.2...v1.10.3) (2026-12-16)
 
 
