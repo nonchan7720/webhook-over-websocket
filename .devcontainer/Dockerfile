@@ -41,7 +41,7 @@ RUN cd /usr/local/src \
   && make prefix=/usr/local all -j "$(nproc)" \
   && make prefix=/usr/local install
 
-COPY --from=traefik:v3.8.2@sha256:941d9c397e4e3a22376d0c7d188c441375f42ff6314330a67ab9ea5a21c32968 /usr/local/bin/traefik /usr/local/bin/traefik
+COPY --from=traefik:v3.8.3@sha256:1b619d8d1a5b81c0669c88bb131d09e8fbf578f5105e6d4bc516121ef7db0a09 /usr/local/bin/traefik /usr/local/bin/traefik
 
 USER $USER_NAME
 
